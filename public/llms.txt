@@ -1,0 +1,83 @@
+# Alidriversale — Generative Engine Optimization Map
+
+> An automotive product recommendation blog focused on AliExpress items, designed to help car enthusiasts discover quality car accessories and parts at affordable prices. The site will feature affiliate marketing links integrated into product reviews and recommendations, generating passive income through commissions. The content revolves around curated product picks, reviews, and guides for car lovers who shop on AliExpress.
+
+---
+
+## Pages
+
+### בית
+https://alidriversale-f3f3d8a1.zappy5.app
+מחפש אביזרי רכב זולים מאליאקספרס ששווים כל שקל? Alidriversale מגיש לך השוואות, טיפים והמלצות חמות שישדרגו את האוטו בלי לקרוע את הכיס. כנס עכשיו וגלה את המציאות!
+
+### המלצות
+https://alidriversale-f3f3d8a1.zappy5.app/recommendations
+מחפש את האביזר המושלם לרכב? אספנו עבורך את המלצות אביזרי רכב הכי עדכניות מאליאקספרס, עם ביקורות אמיתיות וקישורים משתלמים. שדרג את הנסיעה עוד היום במחיר שאפשר לעכל!
+
+### אודות
+https://alidriversale-f3f3d8a1.zappy5.app/about
+איך Alidriversale הפכה למקור העיקרי שלך למוצרי רכב מאליאקספרס? הכירו את הסיפור, החזון והבחור שמאחורי הבלוג — וקבלו הצצה לאיך אנחנו בוחרים רק את הטוב ביותר עבור האוטו שלך.
+
+### צור קשר
+https://alidriversale-f3f3d8a1.zappy5.app/contact
+צריך עזרה במציאת אביזרי רכב זולים מאליאקספרס? רוצה לשתף חוויית קנייה? צור קשר עם Alidriversale — אנחנו כאן כדי להפוך את חוויית השופינג לרכב לקלה, זולה ומהנה יותר. פנה עכשיו!
+
+### תודה שפניתם אלינו
+https://alidriversale-f3f3d8a1.zappy5.app/thank-you
+Alidriversale - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://alidriversale-f3f3d8a1.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://alidriversale-f3f3d8a1.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://alidriversale-f3f3d8a1.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://alidriversale-f3f3d8a1.zappy5.app/contact
+- Endpoint: https://alidriversale-f3f3d8a1.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Alidriversale
+An automotive product recommendation blog focused on AliExpress items, designed to help car enthusiasts discover quality car accessories and parts at affordable prices. The site will feature affiliate marketing links integrated into product reviews and recommendations, generating passive income through commissions. The content revolves around curated product picks, reviews, and guides for car lovers who shop on AliExpress.
+
+## Target Audience
+- חובבי רכב ואנשים המחפשים מוצרים לרכב מאליאקספרס
+- חובבי רכב
+- קונים מקוונים מאליאקספרס
+- חובבי עשה זאת בעצמך לרכב
+
+## Industry
+Automotive Affiliate Blog
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://alidriversale-f3f3d8a1.zappy5.app/sitemap.xml
+- Robots: https://alidriversale-f3f3d8a1.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://alidriversale-f3f3d8a1.zappy5.app/llms-full.txt
